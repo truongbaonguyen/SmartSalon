@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+  --bg-app: #f6f4f1;
+  --surface: #ffffff;
+}
+
+body {
+  background: var(--bg-app);
+  color: #18181b;
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+}
+
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+  #print-receipt-area,
+  #print-receipt-area * {
+    visibility: visible !important;
+  }
+  #print-receipt-area {
+    position: fixed !important;
+    left: 0 !important;
+    top: 0 !important;
+    width: 80mm !important;
+    padding: 4mm !important;
+    margin: 0 !important;
+    background: #fff !important;
+    color: #000 !important;
+    box-shadow: none !important;
+  }
+}

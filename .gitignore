@@ -1,0 +1,13 @@
+.gitignore
+node_modules
+.next
+.open-next
+.wrangler
+data/*.db*
+.env*.local
+.vercel
+
+
+.env
+.env*.local
+tsconfig.tsbuildinfo
